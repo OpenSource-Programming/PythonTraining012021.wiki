@@ -9,13 +9,13 @@ The Training will be a **4 week program** after which you will be assigned a sam
 
 
 **Coders will interacting with each other via Video conferencing hence sharing Video Conferencing Etiquette**:
-Mute yourself when not speaking.
-Be on time.
-Ensure your technology (camera, mic etc...) works correctly.
-Use technology to fully engage remote participants.
-Choose the proper software and hardware.
-Casual Wear is fine but please wear appropriate clothing.
-Frame the camera correctly.
+* Mute yourself when not speaking.
+* Be on time.
+* Ensure your technology (camera, mic etc...) works correctly.
+* Use technology to fully engage remote participants.
+* Choose the proper software and hardware.
+* Casual Wear is fine but please wear appropriate clothing.
+* Frame the camera correctly.
 Have the right light.
 Look into the camera.
 Pay attention.
